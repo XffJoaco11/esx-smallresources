@@ -4,31 +4,11 @@ Config.MaxHeight = 5.0
 Config.MaxLength = 5.0
 Config.DamageNeeded = 100.0
 Config.IdleCamera = true
-Config.EnableProne = true
 Config.JointEffectTime = 60
 Config.RemoveWeaponDrops = true
 Config.RemoveWeaponDropsTimer = 25
 Config.DefaultPrice = 20 -- carwash
 Config.DirtLevel = 0.1 --carwash dirt level
-
-ConsumeablesEat = {
-    ["sandwich"] = math.random(35, 54),
-    ["tosti"] = math.random(40, 50),
-    ["twerks_candy"] = math.random(35, 54),
-    ["snikkel_candy"] = math.random(40, 50),
-}
-
-ConsumeablesDrink = {
-    ["water_bottle"] = math.random(35, 54),
-    ["kurkakola"] = math.random(35, 54),
-    ["coffee"] = math.random(40, 50),
-}
-
-ConsumeablesAlcohol = {
-    ["whiskey"] = math.random(20, 30),
-    ["beer"] = math.random(30, 40),
-    ["vodka"] = math.random(20, 40),
-}
 
 Config.BlacklistedScenarios = {
     ['TYPES'] = {
@@ -98,36 +78,6 @@ Config.BlacklistedPeds = {
     [`s_f_y_sheriff_01`] = true,
     [`s_f_y_cop_01`] = true,
     [`s_m_y_hwaycop_01`] = true,
-}
-
-Config.Teleports = {
-    --Elevator @ labs
-    [1] = {
-        [1] = {
-            coords = vector4(3540.74, 3675.59, 20.99, 167.5),
-            ["AllowVehicle"] = false,
-            drawText = '[E] Take Elevator Up'
-        },
-        [2] = {
-            coords = vector4(3540.74, 3675.59, 28.11, 172.5),
-            ["AllowVehicle"] = false,
-            drawText = '[E] Take Elevator Down'
-        },
-
-    },
-    --Coke Processing Enter/Exit
-    [2] = {
-        [1] = {
-            coords = vector4(909.49, -1589.22, 30.51, 92.24),
-            ["AllowVehicle"] = false,
-            drawText = '[E] Enter Coke Processing'
-        },
-        [2] = {
-            coords = vector4(1088.81, -3187.57, -38.99, 181.7),
-            ["AllowVehicle"] = false,
-            drawText = '[E] Leave'
-        },
-    },
 }
 
 Config.CarWash = { -- carwash
